@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Pokedex</title>
+
+    <!-- css simple para estilos -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+<h1>Pokedex</h1>
+
+
+<!-- barra de busqueda + filtro -->
+<!-- ambos llaman a filterPokemon() que esta en script.js -->
+
+<div>
+
+<input
+type="text"
+id="search"
+placeholder="search pokemon"
+onkeyup="filterPokemon()">
+<!-- busca por nombre mientras escribes -->
+
+
+<select
+id="typeFilter"
+onchange="filterPokemon()">
+<!-- filtra pokemon por tipo -->
+
+<option value="all">all types</option>
+<option value="normal">normal</option>
+<option value="fire">fire</option>
+<option value="water">water</option>
+<option value="grass">grass</option>
+<option value="electric">electric</option>
+<option value="psychic">psychic</option>
+<option value="ice">ice</option>
+<option value="dragon">dragon</option>
+<option value="dark">dark</option>
+<option value="fairy">fairy</option>
+
+</select>
+
+</div>
+
+
+<!-- aqui script.js dibuja toda la pokedex -->
+<!-- usa innerHTML para generar la tabla -->
+<div id="list"></div>
+
+
+<!-- javascript principal -->
+<!-- aqui vive toda la logica: -->
+<!-- fetch api -->
+<!-- render tabla -->
+<!-- search -->
+<!-- filter -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
