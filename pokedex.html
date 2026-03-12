@@ -15,6 +15,11 @@
 
 <h1>Pokedex</h1>
 
+<!-- boton para ir a la batalla -->
+<div style="margin-bottom:20px;">
+    <button onclick="goBattle()">Battle Arena</button>
+</div>
+
 
 <!-- barra de busqueda + filtro -->
 <!-- ambos llaman a filterPokemon() que esta en script.js -->
@@ -51,17 +56,11 @@ onchange="filterPokemon()">
 </div>
 
 
-<!-- aqui script.js dibuja toda la pokedex -->
-<!-- usa innerHTML para generar la tabla -->
+
 <div id="list"></div>
 
 
-<!-- javascript principal -->
-<!-- aqui vive toda la logica: -->
-<!-- fetch api -->
-<!-- render tabla -->
-<!-- search -->
-<!-- filter -->
+
 
 <script src="script.js"></script>
 

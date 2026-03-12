@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Pokemon Battle</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+<h1>Pokemon Battle</h1>
+
+<!-- seleccion de pokemon -->
+
+<div>
+
+<input
+type="text"
+id="pokemon1"
+placeholder="pokemon 1">
+
+<input
+type="text"
+id="pokemon2"
+placeholder="pokemon 2">
+
+<button onclick="startBattle()">
+Start Battle
+</button>
+
+</div>
+
+
+<br><br>
+
+
+<!-- aqui se muestran los turnos -->
+
+<div id="battleLog"></div>
+
+
+<br>
+
+
+<!-- ganador -->
+
+<h2 id="winnerText"></h2>
+
+<img id="winnerImg" width="200">
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
